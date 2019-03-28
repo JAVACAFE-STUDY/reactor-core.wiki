@@ -16,6 +16,7 @@
 * 4.1. Flux, an Asynchronous Sequence of 0-N Items
 * 4.2. Mono, an Asynchronous 0-1 Result
 * 4.3. Simple Ways to Create a Flux or Mono and Subscribe to It
+  * 4.3.4. On Backpressure, and ways to reshape requests
 * 4.4. Programmatically creating a sequence
 * 4.5. Threading and Schedulers
 * 4.6. Handling Errors
