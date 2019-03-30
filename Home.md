@@ -15,7 +15,8 @@
 ## 4. Reactor Core Features
 * 4.1. Flux, an Asynchronous Sequence of 0-N Items
 * 4.2. Mono, an Asynchronous 0-1 Result
-* 4.3. Simple Ways to Create a Flux or Mono and Subscribe to It
+* [4.3. Simple Ways to Create a Flux or Mono and Subscribe to It](4.3)
+  * [4.3.1. 4.3.1. subscribe Method Examples](4.3.1)
   * [4.3.2. Cancelling a subscribe() with its Disposable](4.3.2)
   * [4.3.3. Alternative to lambdas: BaseSubscriber](4.3.3)
   * [4.3.4. On Backpressure, and ways to reshape requests](On-Backpressure,-and-ways-to-reshape-requests)
