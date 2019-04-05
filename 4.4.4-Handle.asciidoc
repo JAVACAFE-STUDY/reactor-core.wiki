@@ -11,8 +11,6 @@ Flux<R> handle(BiConsumer<T, SynchronousSink<R>>);
 
 아래의 경우를 생각해봅시다. 리액티브 스트림에서 `null`이란 허용되지 않는 값입니다. 만약, 이전에 구성된 map을 사용해야 하지만 해당 map에서 때로는 null을 보내준다고 한다면 어떻게 될까요??
 
-예를 들어, 아래의 메서드는 inter
-
 예를 들어, 다음은 정수의 제공자에 안전하게 적용이 가능합니다.
 [source,java]
 ----
