@@ -22,6 +22,8 @@
   * [4.3.4. On Backpressure, and ways to reshape requests](On-Backpressure,-and-ways-to-reshape-requests)
 
 * 4.4. Programmatically creating a sequence
+  * [4.4.2. Asynchronous & multi-threaded: create](Asynchronous-&-multi-threaded:-create)
+  * [4.3.4. On Backpressure, and ways to reshape requests](On-Backpressure,-and-ways-to-reshape-requests)
 * 4.5. Threading and Schedulers
 * 4.6. Handling Errors
 * 4.7. Processors
