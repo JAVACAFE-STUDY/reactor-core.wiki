@@ -24,6 +24,7 @@
 * 4.4. Programmatically creating a sequence
   * [4.4.2. Asynchronous & multi-threaded: create](https://github.com/JAVACAFE-STUDY/reactor-core/wiki/Asynchronous-&-multi-threaded:-create)
   * [4.4.3. Asynchronous but single-threaded: push](https://github.com/JAVACAFE-STUDY/reactor-core/wiki/Asynchronous-but-single-threaded:-push)
+  * [4.4.4. Handle](4.4.4.-Handle) 
 * [4.5. Threading and Schedulers](4.5.-Threading-and-Schedulers)
 * 4.6. Handling Errors
 * 4.7. Processors
