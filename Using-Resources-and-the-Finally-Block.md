@@ -1,4 +1,4 @@
-- 명령형 프로그래밍에서는 마지막에 finally 블럭을 사용하여 리소스 정리, Java 7의 try-with-resource 구성을 이용해 마지막 정리 작업을 할 수있습니다.
+- 명령형 프로그래밍에서는 마지막에 finally 블럭이나, Java 7의 try-with-resource 구성을 이용해 리소스 정리 작업을 할 수있습니다.
 
 > Imperative use of finally
 ```java
@@ -46,10 +46,9 @@ Flux.just("foo", "bar")
 4. take(1)은 취소 후 다음 1개의 item으 방출합니다.
 
 
-
 #### using
 
-On the other hand, using handles the case where a Flux is derived from a resource, and that resource must be acted upon whenever processing is done. 
+- `using` handles the case where a `Flux` is derived from a resource, and that resource must be acted upon whenever processing is done. 
 - [using 마블 다이어그램](https://github.com/reactor/reactor-core/blob/master/reactor-core/src/main/java/reactor/core/publisher/doc-files/marbles/usingForFlux.svg)
 
 
