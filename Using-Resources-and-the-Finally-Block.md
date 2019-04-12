@@ -1,5 +1,4 @@
-
-The last parallel to draw with imperative programming is the cleaning up that can be done either via a "Use of the finally block to clean up resources" or a "Java 7 try-with-resource construct", both shown below:
+- 명령형 프로그래밍에서는 마지막에 finally 블럭을 사용하여 리소스 정리, Java 7의 try-with-resource 구성을 이용해 마지막 정리 작업을 할 수있습니다.
 
 > Imperative use of finally
 ```java
@@ -41,14 +40,20 @@ Flux.just("foo", "bar")
     .take(1); // 4
 ``` 
 
-1. doFinally consumes a SignalType for the type of termination.
-2. Similarly to finally blocks, we always record the timing.
-3. Here we also increment statistics in case of cancellation only.
-4. take(1) will cancel after 1 item is emitted.
+1. doFinally에서는 종료될 때 SignalType의 타입을 소비한다.
+2. finally 블록과 마찬가지로 Stats의 stopTimerAndRecordTiming() 메소드를 실행합니다. 
+3. SignalType이 CANCEL일 경우에만 통계값을 증가 시킵니다.
+4. take(1)은 취소 후 다음 1개의 item으 방출합니다.
 
 
-On the other hand, using handles the case where a Flux is derived from a resource, and that resource must be acted upon whenever processing is done. Let’s replace the AutoCloseable interface of "try-with-resource" with a Disposable:
 
+#### using
+
+On the other hand, using handles the case where a Flux is derived from a resource, and that resource must be acted upon whenever processing is done. 
+- [using 마블 다이어그램](https://github.com/reactor/reactor-core/blob/master/reactor-core/src/main/java/reactor/core/publisher/doc-files/marbles/usingForFlux.svg)
+
+
+"try-with-resource"에서 AutoCloseable 인터페이스를 Disposable로 변경
 > The Disposable resource
 ```java
 AtomicBoolean isDisposed = new AtomicBoolean();
@@ -65,10 +70,7 @@ Disposable disposableInstance = new Disposable() {
 };
 ```
 
-#### using
-
 - "try-with-resource" 패턴과 비슷
-- [using 마블 다이어그램]( https://github.com/reactor/reactor-core/blob/master/reactor-core/src/main/java/reactor/core/publisher/doc-files/marbles/usingForFlux.svg)
 
 > Reactive try-with-resource: using()
 ```
