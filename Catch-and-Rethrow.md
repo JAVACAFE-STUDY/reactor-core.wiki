@@ -30,6 +30,7 @@ Flux.just("timeout1")
 ```
 
 - onErrorMap을 이용해 좀더 쉽고 간결하게 사용 가능합니다.
+- [onErrorMap 마블 다이어그램](https://github.com/reactor/reactor-core/blob/master/reactor-core/src/main/java/reactor/core/publisher/doc-files/marbles/onErrorMapForFlux.svg)
 ```java
 Flux.just("timeout1")
     .flatMap(k -> callExternalService(k))
