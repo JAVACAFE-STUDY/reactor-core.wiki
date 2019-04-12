@@ -40,10 +40,10 @@ Flux.just("foo", "bar")
     .take(1); // 4
 ``` 
 
-1. doFinally에서는 종료될 때 SignalType의 타입을 소비한다.
+1. doFinally에서는 종료 타입으로 SignalType을 사용한다.
 2. finally 블록과 마찬가지로 Stats의 stopTimerAndRecordTiming() 메소드를 실행합니다. 
 3. SignalType이 CANCEL일 경우에만 통계값을 증가 시킵니다.
-4. take(1)은 취소 후 다음 1개의 item으 방출합니다.
+4. take(1)은 취소 후 다음 1개의 item을 방출합니다.
 
 
 #### using
