@@ -79,7 +79,7 @@ java.lang.RuntimeException: boom
 
 위에서 보듯이 `retry(1)` 는 오직 기존의 `interval`을 다시 0부터 구독할수 있도록 해줍니다. 두번째 작업이 진행되면서 여전히 에러가 발생할경우, 포기하고 에러 downstream으로 보내줍니다.
 
-image:https://projectreactor.io/docs/core/release/api/reactor/core/publisher/doc-files/marbles/retryWhenForMono.svg[]
+https://projectreactor.io/docs/core/release/api/reactor/core/publisher/doc-files/marbles/retryWhenForMono.svg
 
 `retry` 에는 좀 더 강력한 옵션을 가진 `retryWhen` 도 존재합니다. 이 연산자는 companion `Flux` 를 이용하여 재시도를 할지 아니면 에러를 downstream에 전달할지를 결장할수 있습니다. 이 companion `Flux` 는 연산자를 통해서 만들어지지만, 사용자가 직접 이를 재시작이 필요한상황에 맞게 수정할 수 있습니다.
 
