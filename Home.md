@@ -27,7 +27,7 @@
   * [4.4.3. Asynchronous but single-threaded: push](https://github.com/JAVACAFE-STUDY/reactor-core/wiki/Asynchronous-but-single-threaded:-push)
   * [4.4.4. Handle](4.4.4.-Handle) 
 * [4.5. Threading and Schedulers](4.5.-Threading-and-Schedulers)
-* 4.6. Handling Errors
+* [4.6. Handling Errors](4.6.-Handling-Errors)
   * [4.6.2. Handling Exceptions in Operators or Functions](Handling-Exceptions-in-Operators-or-Functions)
 * 4.7. Processors
 ## 5. Kotlin support
