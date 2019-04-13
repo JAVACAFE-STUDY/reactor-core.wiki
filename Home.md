@@ -28,6 +28,8 @@
   * [4.4.4. Handle](4.4.4.-Handle) 
 * [4.5. Threading and Schedulers](4.5.-Threading-and-Schedulers)
 * [4.6. Handling Errors](4.6.-Handling-Errors)
+  * [4.6.1. Error Handling Operators]
+    * [retry](retry)
   * [4.6.2. Handling Exceptions in Operators or Functions](Handling-Exceptions-in-Operators-or-Functions)
 * 4.7. Processors
 ## 5. Kotlin support
