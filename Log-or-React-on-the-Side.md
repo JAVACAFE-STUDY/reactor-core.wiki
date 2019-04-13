@@ -14,7 +14,7 @@ catch (RuntimeException error) {
 
 [doOnError 마블 다이어그램](https://github.com/reactor/reactor-core/blob/master/reactor-core/src/main/java/reactor/core/publisher/doc-files/marbles/doOnErrorForFlux.svg)
 
-- doOnError 연산자와 doOn 접두어가 붙은 모든 연산자는 때로는 "side-effect"를 부릅니다.
+- doOnError 연산자와 doOn 접두어가 붙은 모든 연산자는 때로는 "side-effect"라 부릅니다.
 - 시퀀스 이벤트를 수정하지 않고 내부를 들여다 볼 수 있습니다.
 
 > 예제
