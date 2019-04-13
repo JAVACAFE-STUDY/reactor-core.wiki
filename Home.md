@@ -29,6 +29,9 @@
 * [4.5. Threading and Schedulers](4.5.-Threading-and-Schedulers)
 * [4.6. Handling Errors](4.6.-Handling-Errors)
   * [4.6.1. Error Handling Operators]
+    * [Catch and Rethrow](Catch-and-Rethrow)
+    * [Log or React on the Side](Log-or-React-on-the-Side)
+    * [Using Resources and the Finally Block](Using-Resources-and-the-Finally-Block)
     * [retry](retry)
   * [4.6.2. Handling Exceptions in Operators or Functions](Handling-Exceptions-in-Operators-or-Functions)
 * 4.7. Processors
