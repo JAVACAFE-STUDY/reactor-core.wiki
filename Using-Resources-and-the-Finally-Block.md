@@ -48,7 +48,7 @@ Flux.just("foo", "bar")
 
 #### using
 
-- `using` handles the case where a `Flux` is derived from a resource, and that resource must be acted upon whenever processing is done. 
+- "try-with-resource" 패턴과 비슷
 - [using 마블 다이어그램](https://github.com/reactor/reactor-core/blob/master/reactor-core/src/main/java/reactor/core/publisher/doc-files/marbles/usingForFlux.svg)
 
 
@@ -68,8 +68,6 @@ Disposable disposableInstance = new Disposable() {
     }
 };
 ```
-
-- "try-with-resource" 패턴과 비슷
 
 > Reactive try-with-resource: using()
 ```
