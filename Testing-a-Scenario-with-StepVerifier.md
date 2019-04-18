@@ -34,7 +34,7 @@ public void verify() {
 
 ### Better identifying test failures
 
-StepVerifier는 fail이 발생하였을 때, 어느 expecation 단계에서 fail이 발생하였는지 더 정확히 파악하기 위한 방법을 제공
+StepVerifier는 fail이 발생하였을 때, 어느 expecation 단계에서 fail이 발생하였는지 자세히 파악하기 위한 방법을 제공
 
 * **as(String)**: 예측(expectation) 실패시, error messages에 설명을 작성(expect* 메소드 다음에 사용)
 
