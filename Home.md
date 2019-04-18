@@ -40,8 +40,8 @@
 * 5.2. Requirements
 * 5.3. Extensions
 * 5.4. Null-safety
-## 6. Testing
-* 6.1. Testing a Scenario with StepVerifier
+## [6. Testing](Testing)
+* [6.1. Testing a Scenario with StepVerifier](Testing-a-Scenario-with-StepVerifier)
 * 6.2. Manipulating Time
 * 6.3. Performing Post-execution Assertions with StepVerifier
 * 6.4. Testing the Context
