@@ -44,8 +44,8 @@
 * [6.1. Testing a Scenario with StepVerifier](Testing-a-Scenario-with-StepVerifier)
 * [6.2. Manipulating Time](Manipulating-Time)
 * [6.3. Performing Post-execution Assertions with StepVerifier](6.3.-Performing-Post-execution-Assertions-with-StepVerifier)
-* [6.4. Testing the Context](6.3.-Performing-Post-execution-Assertions-with-StepVerifier)
-* [6.5. Manually Emitting with TestPublisher](6.3.-Performing-Post-execution-Assertions-with-StepVerifier)
+* [6.4. Testing the Context](6.3.-Performing-Post-execution-Assertions-with-StepVerifier#6.4. Testing the Context)
+* [6.5. Manually Emitting with TestPublisher](6.3.-Performing-Post-execution-Assertions-with-StepVerifier#6.5. Manually Emitting with TestPublisher )
 * 6.6. Checking the Execution Path with PublisherProbe
 ## 7. Debugging Reactor
 * 7.1. The Typical Reactor Stack Trace
