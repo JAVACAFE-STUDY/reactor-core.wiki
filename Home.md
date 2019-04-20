@@ -46,7 +46,7 @@
 * [6.3. Performing Post-execution Assertions with StepVerifier](6.3.-Performing-Post-execution-Assertions-with-StepVerifier)
 * [6.4. Testing the Context](6.3.-Performing-Post-execution-Assertions-with-StepVerifier#64-Testing-the-Context)
 * [6.5. Manually Emitting with TestPublisher](6.3.-Performing-Post-execution-Assertions-with-StepVerifier#65-Manually-Emitting-with-TestPublisher)
-* 6.6. Checking the Execution Path with PublisherProbe
+* [6.6. Checking the Execution Path with PublisherProbe](6.6.-Checking-the-Execution-Path-with-PublisherProbe)
 ## 7. Debugging Reactor
 * 7.1. The Typical Reactor Stack Trace
 * 7.2. Activating Debug Mode
