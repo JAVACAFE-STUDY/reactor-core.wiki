@@ -34,7 +34,7 @@
     * [Using Resources and the Finally Block](Using-Resources-and-the-Finally-Block)
     * [retry](retry)
   * [4.6.2. Handling Exceptions in Operators or Functions](Handling-Exceptions-in-Operators-or-Functions)
-* 4.7. Processors
+* [4.7. Processors](4.7.-Processors)
 ## 5. Kotlin support
 * 5.1. Introduction
 * 5.2. Requirements
