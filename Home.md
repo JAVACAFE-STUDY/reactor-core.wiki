@@ -54,7 +54,7 @@
 * 7.4. Logging a sequence
 ## 8. Advanced Features and Concepts
 * 8.1. Mutualizing Operator Usage
-* 8.2. Hot vs Cold(Hot-vs-Cold)
+* [8.2. Hot vs Cold](Hot-vs-Cold)
 * 8.3. Broadcasting to Multiple Subscribers with ConnectableFlux
 * 8.4. Three Sorts of Batching
 * 8.5. Parallelizing Work with ParallelFlux
