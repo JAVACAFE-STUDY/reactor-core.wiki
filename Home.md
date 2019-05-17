@@ -59,7 +59,7 @@
 * 8.4. Three Sorts of Batching
 * 8.5. Parallelizing Work with ParallelFlux
 * 8.6. Replacing Default Schedulers
-* 8.7. Using Global Hooks
+* [8.7. Using Global Hooks](Using-Global-Hooks)
 * 8.8. Adding a Context to a Reactive Sequence
 * 8.9. Dealing with Objects that need cleanup
 * 8.10. Null-safety
