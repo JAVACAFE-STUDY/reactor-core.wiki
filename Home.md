@@ -62,7 +62,7 @@
 * [8.7. Using Global Hooks](Using-Global-Hooks)
 * 8.8. Adding a Context to a Reactive Sequence
 * 8.9. Dealing with Objects that need cleanup
-* 8.10. Null-safety
+* [8.10. Null-safety](8.10.-Null-safety)
 ## Appendix A: Which operator do I need?
 * A.1. Creating a New Sequence…​
 * A.2. Transforming an Existing Sequence
@@ -77,8 +77,8 @@
 * [B.1. How do I wrap a synchronous, blocking call?](How-do-I-wrap-a-synchronous,-blocking-call%3F)
 * [B.2. I used an operator on my Flux but it doesn’t seem to apply. What gives?](I-used-an-operator-on-my-Flux-but-it-doesn’t-seem-to-apply.-What-gives%3F)
 * B.3. My Mono zipWith/zipWhen is never called
-* B.4. How to use retryWhen to emulate retry(3)?
-* B.5. How to use retryWhen for exponential backoff?
+* [B.4. How to use retryWhen to emulate retry(3)?](B.4.-How-to-use-retryWhen-to-emulate-retry(3)%3F)
+* [B.5. How to use retryWhen for exponential backoff?](B.5.-How-to-use-retryWhen-for-exponential-backoff%3F)
 * B.6. How do I ensure thread affinity using publishOn()?
 ## Appendix C: Reactor-Extra
 * C.1. TupleUtils and Functional Interfaces
