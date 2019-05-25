@@ -75,7 +75,7 @@
 * A.9. Multicasting a Flux to several Subscribers
 ## Appendix B: FAQ, Best Practices, and "How do I…​?"
 * [B.1. How do I wrap a synchronous, blocking call?](How-do-I-wrap-a-synchronous,-blocking-call%3F)
-* B.2. I used an operator on my Flux but it doesn’t seem to apply. What gives?
+* [B.2. I used an operator on my Flux but it doesn’t seem to apply. What gives?](I-used-an-operator-on-my-Flux-but-it-doesn’t-seem-to-apply.-What-gives%3F)
 * B.3. My Mono zipWith/zipWhen is never called
 * B.4. How to use retryWhen to emulate retry(3)?
 * B.5. How to use retryWhen for exponential backoff?
