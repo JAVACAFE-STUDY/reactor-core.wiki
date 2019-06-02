@@ -66,7 +66,7 @@
 ## Appendix A: Which operator do I need?
 * A.1. Creating a New Sequence…​
 * A.2. Transforming an Existing Sequence
-* A.3. Peeking into a Sequence
+* [A.3. Peeking into a Sequence](Peeking-into-a-Sequence)
 * A.4. Filtering a Sequence
 * A.5. Handling Errors
 * A.6. Working with Time
