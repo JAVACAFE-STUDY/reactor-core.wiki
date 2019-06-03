@@ -51,7 +51,7 @@
 * [7.1. The Typical Reactor Stack Trace](The-Typical-Reactor-Stack-Trace)
 * [7.2. Activating Debug Mode](Activating-Debug-Mode)
 * [7.3. Reading a Stack Trace in Debug Mode](7.3.-Reading-a-Stack-Trace-in-Debug-Mode)
-* 7.4. Logging a sequence
+* [7.4. Logging a sequence](7.4.-Logging-a-sequence)
 ## 8. Advanced Features and Concepts
 * 8.1. Mutualizing Operator Usage
 * [8.2. Hot vs Cold](Hot-vs-Cold)
