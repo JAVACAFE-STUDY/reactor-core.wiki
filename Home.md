@@ -79,7 +79,7 @@
 * B.3. My Mono zipWith/zipWhen is never called
 * [B.4. How to use retryWhen to emulate retry(3)?](B.4.-How-to-use-retryWhen-to-emulate-retry(3)%3F)
 * [B.5. How to use retryWhen for exponential backoff?](B.5.-How-to-use-retryWhen-for-exponential-backoff%3F)
-* B.6. How do I ensure thread affinity using publishOn()?
+* [B.6. How do I ensure thread affinity using publishOn()?][B.6.-How-do-I-ensure-thread-affinity-using-publishOn()]
 ## Appendix C: Reactor-Extra
 * C.1. TupleUtils and Functional Interfaces
 * C.2. Math Operators With MathFlux
