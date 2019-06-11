@@ -70,7 +70,7 @@
 * A.4. Filtering a Sequence
 * [A.5. Handling Errors](Handling-Errors)
 * A.6. Working with Time
-* A.7. Splitting a Flux
+* [A.7. Splitting a Flux](A.7.-Splitting-a-Flux)
 * A.8. Going Back to the Synchronous World
 * [A.9. Multicasting a Flux to several Subscribers](A.9.-Multicasting-a-Flux-to-several-Subscribers)
 ## Appendix B: FAQ, Best Practices, and "How do I…​?"
